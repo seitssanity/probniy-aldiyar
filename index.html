@@ -1,111 +1,394 @@
 <!DOCTYPE html>
 <html lang="ru">
-  <head>
-    <meta charset="utf-8">
-    <meta name="description" content="Кафе «Алдияр» в Астане: восточная, китайская и европейская кухня, лаундж-бар. Филиалы: Сауран 10В и Култегін 10. Бронь стола в WhatsApp.">
-    <meta name="theme-color" content="#5a0303">
-    <meta name="color-scheme" content="light">
-    <meta name="format-detection" content="telephone=no">
-    <meta name="mobile-web-app-capable" content="yes">
-    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-    <title>Кафе «Алдияр»</title>
-    <link rel="icon" type="image/png" href="images/favicon.png">
-    <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,700;1,500&family=Manrope:wght@400;600;800&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="style.css">
-    <noscript>
-      <style>
-        .rv {
-          opacity: 1;
-          transform: none;
-        }
-      </style>
-    </noscript>
-  </head>
-  <body>
-    <nav>
-      <div class="wrap">
+<head>
+  <meta charset="utf-8">
+  <meta name="description" content="Кафе «Алдияр» в Астане: восточная, китайская и европейская кухня, lounge bar. Меню с ценами, два филиала, бронь стола в WhatsApp.">
+  <meta name="theme-color" content="#14100e">
+  <meta name="color-scheme" content="light">
+  <meta name="format-detection" content="telephone=no">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Кафе «Алдияр» — домашняя кухня в Астане</title>
+
+  <link rel="canonical" href="https://seitssanity.github.io/probniy-aldiyar/">
+  <meta property="og:type" content="restaurant">
+  <meta property="og:title" content="Кафе «Алдияр» — домашняя кухня в Астане">
+  <meta property="og:description" content="Бешбармак, манты, плов и лагман. Два филиала в Астане, бронь стола в WhatsApp.">
+  <meta property="og:url" content="https://seitssanity.github.io/probniy-aldiyar/">
+  <meta property="og:image" content="https://seitssanity.github.io/probniy-aldiyar/images/hero-plov.jpg">
+  <meta property="og:locale" content="ru_RU">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" type="image/png" href="images/favicon.png">
+  <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Restaurant",
+    "name": "Кафе «Алдияр»",
+    "servesCuisine": ["Восточная", "Китайская", "Европейская"],
+    "telephone": "+77771555288",
+    "priceRange": "₸₸",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "ул. Сауран, 10В",
+      "addressLocality": "Астана",
+      "addressCountry": "KZ"
+    },
+    "openingHours": "Mo-Su 10:00-23:00",
+    "url": "https://seitssanity.github.io/probniy-aldiyar/"
+  }
+  </script>
+
+  <noscript>
+    <style>.rv { opacity: 1; transform: none; }</style>
+  </noscript>
+</head>
+<body>
+<a class="skip" href="#main">Перейти к содержанию</a>
+
+<header class="site-head" id="site-head">
+  <div class="wrap head-in">
+    <a class="brand" href="#top" aria-label="Кафе «Алдияр» — на главную">
+      <img src="images/logo.webp" alt="" width="44" height="44">
+      <span>
         <b>Алдияр</b>
-        <div>
-          <a href="#about">О нас</a>
-          <a href="#menu">Блюда</a>
-          <a class="keep" href="#contact">Контакты</a>
-        </div>
-      </div>
+        <small>кафе · Астана</small>
+      </span>
+    </a>
+
+    <button class="burger" id="burger" type="button" aria-expanded="false" aria-controls="site-nav">
+      <span></span><span></span>
+      <span class="sr">Меню</span>
+    </button>
+
+    <nav class="nav" id="site-nav" aria-label="Главное меню">
+      <a href="#about">О нас</a>
+      <a href="#menu">Меню</a>
+      <a href="#branches">Филиалы</a>
+      <a href="#contact">Контакты</a>
     </nav>
-    <header class="hero">
-      <div class="steam" id="steam" aria-hidden="true"></div>
-      <div class="orn" aria-hidden="true"></div>
-      <div>
-        <div class="stage" id="stage">
-          <div class="ring"></div>
-          <div class="ring b"></div>
-          <img class="logo" id="logo" alt="Логотип кафе «Алдияр»: улыбающийся повар со скрещёнными руками" src="images/logo.webp">
-        </div>
-        <h1 id="title" aria-label="Алдияр">Алдияр</h1>
-        <div class="loc">📍 г. Астана</div>
-        <p>Кафе, где вас встречают как дорогих гостей</p>
-        <div class="kick">Восточная · Китайская · Европейская кухня · Lounge bar</div>
-        <div class="btns">
-          <a class="btn main" href="https://wa.me/77771555288" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path fill-rule="evenodd" d="M12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2Zm5.8 14.2c-.2.7-1.4 1.300-2 1.400-.5.1-1.200.1-1.900-.1-1.800-.6-3.500-1.700-5-4.100-.7-1-1-2-1-2.800 0-1 .6-1.500.9-1.800.2-.2.600-.2.800-.2h.5c.2 0 .4.100.6.500l.8 1.900c.1.200 0 .4-.1.600l-.4.500c-.2.200-.3.400-.1.700.6 1 1.400 1.800 2.500 2.300.3.200.5.100.7-.1l.6-.8c.2-.2.400-.2.600-.1l1.800.9c.3.100.4.300.4.500s0 .8-.2 1.500Z"/></svg>Написать в WhatsApp</a>
-          <a class="btn" href="https://www.instagram.com/kafe_aldiyar" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5Zm0 2a3 3 0 0 0-3 3v10a3 3 0 0 0 3 3h10a3 3 0 0 0 3-3V7a3 3 0 0 0-3-3H7Zm5 3.500a4.500 4.500 0 1 1 0 9 4.500 4.500 0 0 1 0-9Zm0 2a2.500 2.500 0 1 0 0 5 2.500 2.500 0 0 0 0-5ZM17.500 5.500a1.200 1.200 0 1 1 0 2.400 1.200 1.200 0 0 1 0-2.400Z"/></svg>Instagram</a>
-        </div>
-      </div>
-    </header>
-    <div class="marq" aria-hidden="true">
-      <div id="mq"></div>
+
+    <div class="head-actions">
+      <a class="head-phone" href="tel:+77771555288">+7 777 155 52 88</a>
+      <a class="btn btn-gold btn-sm" href="https://wa.me/77771555288" target="_blank" rel="noopener">Забронировать</a>
     </div>
-    <section id="about">
-      <div class="wrap about">
-        <div class="rv">
-          <h2>Вкус, который собирает за одним столом</h2>
-          <p>«Алдияр» — это домашняя кухня, щедрые порции и тёплый приём. Мы готовим из свежих продуктов, встречаем гостей с улыбкой и делаем всё, чтобы вы захотели вернуться.</p>
-          <p>Обед в перерыв, семейный ужин или праздник с друзьями — для каждого случая найдётся стол.</p>
-        </div>
-        <div class="facts rv">
-          <div><b>Свежее каждый день</b>Готовим по ходу дня, а не впрок</div>
-          <div><b>Для любого повода</b>Обеды, ужины, банкеты и торжества</div>
-          <div><b>Гостеприимство</b>Встречаем так, как принято у нас</div>
-        </div>
+  </div>
+</header>
+
+<main id="main">
+  <!-- ПЕРВЫЙ ЭКРАН -->
+  <section class="hero" id="top">
+    <div class="hero-media">
+      <img src="images/hero-plov.jpg" alt="Плов с бараниной и чесноком в узбекской пиале" width="1600" height="980">
+    </div>
+    <div class="wrap hero-in">
+      <p class="eyebrow"><span class="dot"></span> Сауран 10В · Култегін 10</p>
+      <h1>Домашняя кухня, которая собирает за столом</h1>
+      <p class="hero-lead">
+        Бешбармак, манты, плов и лагман по семейным рецептам.
+        Готовим каждый день и встречаем так, как принято у нас.
+      </p>
+      <div class="hero-btns">
+        <a class="btn btn-gold" href="https://wa.me/77771555288" target="_blank" rel="noopener">
+          Забронировать стол
+        </a>
+        <a class="btn btn-ghost" href="#menu">Смотреть меню</a>
       </div>
-    </section>
-    <div class="orn div" aria-hidden="true"></div>
-    <section id="menu">
-      <div class="wrap rv">
-        <h2>Что бы вы хотели попробовать?</h2>
-        <p class="hint">Листайте или перетаскивайте карточки</p>
-        <div class="vp" id="vp" tabindex="0" role="region" aria-roledescription="карусель" aria-label="Горячие блюда">
-          <div class="track" id="track"></div>
+      <ul class="hero-facts">
+        <li><b>10:00–23:00</b><span>каждый день</span></li>
+        <li><b>2 филиала</b><span>в Астане</span></li>
+        <li><b>3 кухни</b><span>и lounge bar</span></li>
+      </ul>
+    </div>
+    <a class="hero-scroll" href="#about" aria-label="Листать вниз"><span></span></a>
+  </section>
+
+  <div class="marq" aria-hidden="true">
+    <div class="marq-track">
+      <span>Восточная кухня ✦ Китайская кухня ✦ Европейская кухня ✦ Lounge bar ✦ Домашние рецепты ✦ Банкеты ✦</span>
+      <span>Восточная кухня ✦ Китайская кухня ✦ Европейская кухня ✦ Lounge bar ✦ Домашние рецепты ✦ Банкеты ✦</span>
+    </div>
+  </div>
+
+  <!-- О НАС -->
+  <section class="section about" id="about">
+    <div class="wrap about-grid">
+      <div class="about-text rv">
+        <p class="eyebrow dark">О нас</p>
+        <h2>Вкус, который собирает за одним столом</h2>
+        <p>
+          «Алдияр» — это домашняя кухня, щедрые порции и тёплый приём.
+          Мы готовим из свежих продуктов и подаём так, чтобы вы захотели вернуться.
+        </p>
+        <p>
+          Обед в перерыв, семейный ужин или праздник с друзьями — для каждого
+          случая найдётся стол. В зале есть тихие места для двоих и большой стол для компании.
+        </p>
+
+        <div class="nums">
+          <div><b>12 лет</b><span>готовим для гостей</span></div>
+          <div><b>80 гостей</b><span>вместит банкетный зал</span></div>
+          <div><b>40 минут</b><span>среднее время подачи</span></div>
         </div>
-        <div class="ctl">
-          <button id="prev" aria-label="Назад"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></button>
-          <div class="dots" id="dots"></div>
-          <button id="next" aria-label="Вперёд"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
-        </div>
+
+        <blockquote class="quote">
+          «Гость в доме — праздник. Мы просто продолжаем традицию.»
+          <cite>Алдияр, основатель кафе</cite>
+        </blockquote>
       </div>
-    </section>
-    <section id="branches">
-      <div class="wrap rv">
-        <h2>Наши филиалы</h2>
-        <div class="br">
-          <a class="bc" href="https://www.google.com/maps/search/?api=1&amp;query=Астана+Сауран+10В" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7Zm0 9.500a2.500 2.500 0 1 1 0-5 2.500 2.500 0 0 1 0 5Z"/></svg><span><b>Сауран 10В</b><small>Астана · Открыть на карте</small></span></a>
-          <a class="bc" href="https://www.google.com/maps/search/?api=1&amp;query=Астана+Култегін+10" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7Zm0 9.500a2.500 2.500 0 1 1 0-5 2.500 2.500 0 0 1 0 5Z"/></svg><span><b>Култегін 10</b><small>Астана · Открыть на карте</small></span></a>
-        </div>
-      </div>
-    </section>
-    <div class="cta" id="contact">
-      <div class="orn t" aria-hidden="true"></div>
-      <div class="orn b" aria-hidden="true"></div>
-      <h2 class="rv">Забронируйте стол</h2>
-      <p class="rv">Напишите нам в WhatsApp — ответим и подтвердим бронь. Свежие новости и фото блюд — в Instagram.</p>
-      <div class="btns">
-        <a class="btn main" href="https://wa.me/77771555288" target="_blank" rel="noopener">WhatsApp: +7 777 155 52 88</a>
-        <a class="btn" href="https://www.instagram.com/kafe_aldiyar" target="_blank" rel="noopener">@kafe_aldiyar</a>
+
+      <div class="about-photo rv">
+        <img class="about-main" src="images/interior.jpg" alt="Тёмный зал кафе с тёплыми лампами и деревянной мебелью" width="1200" height="900" loading="lazy">
+        <img class="about-photo-small" src="images/hall.jpg" alt="Зал с кирпичными стенами и мягкими диванами" width="900" height="1200" loading="lazy">
       </div>
     </div>
-    <footer>© Кафе «Алдияр» · Астана · Восточная, китайская и европейская кухня · Lounge bar</footer>
-    <script src="script.js"></script>
-  </body>
+  </section>
+
+  <!-- МЕНЮ -->
+  <section class="section menu" id="menu">
+    <div class="wrap">
+      <div class="sec-head rv">
+        <div>
+          <p class="eyebrow dark">Меню</p>
+          <h2>Что сегодня на столе</h2>
+        </div>
+        <p class="sec-lead">
+          Четыре главных блюда — то, с чего начинают почти все.
+          Полное меню смотрите ниже.
+        </p>
+      </div>
+
+      <div class="dishes">
+        <article class="dish rv">
+          <div class="dish-photo">
+            <img src="images/beshbarmak.webp" alt="Бешбармак: кусочки теста с мясом и луковым соусом" width="500" height="375" loading="lazy">
+            <span class="badge">Главное блюдо</span>
+          </div>
+          <div class="dish-body">
+            <h3>Бешбармак</h3>
+            <p>Нежное мясо, тонкие пласты теста и наваристый бульон. Едят руками — так велит традиция.</p>
+            <div class="dish-foot">
+              <span class="weight">700 г</span>
+              <span class="price">3 200 ₸</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="dish rv">
+          <div class="dish-photo">
+            <img src="images/manty.webp" alt="Манты с мясом и луком на узбекском блюде" width="500" height="375" loading="lazy">
+          </div>
+          <div class="dish-body">
+            <h3>Манты</h3>
+            <p>Паровые пельмени с рубленым мясом и луком. Тесто тонкое, внутри много сока.</p>
+            <div class="dish-foot">
+              <span class="weight">6 шт · 420 г</span>
+              <span class="price">1 900 ₸</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="dish rv">
+          <div class="dish-photo">
+            <img src="images/plov.webp" alt="Рассыпчатый плов с мясом и морковью" width="500" height="375" loading="lazy">
+          </div>
+          <div class="dish-body">
+            <h3>Плов</h3>
+            <p>Рассыпчатый рис, мясо, морковь и зира. Готовим в казане на всю компанию.</p>
+            <div class="dish-foot">
+              <span class="weight">500 г</span>
+              <span class="price">2 600 ₸</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="dish rv">
+          <div class="dish-photo">
+            <img src="images/lagman.webp" alt="Лагман с тянутой лапшой и мясным соусом" width="500" height="375" loading="lazy">
+          </div>
+          <div class="dish-body">
+            <h3>Лагман</h3>
+            <p>Тянутая лапша и густой соус из мяса и овощей. Сытное, пряное и яркое блюдо.</p>
+            <div class="dish-foot">
+              <span class="weight">450 г</span>
+              <span class="price">2 200 ₸</span>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <!-- Цены ниже — пример. Замените на свои. -->
+      <div class="full-menu rv">
+        <h3 class="full-menu-title">Полное меню</h3>
+        <div class="menu-cols">
+          <div class="menu-col">
+            <h4>Супы</h4>
+            <p class="price-row"><span>Сорпа с бараниной</span><i></i><b>1 400 ₸</b></p>
+            <p class="price-row"><span>Шурпа</span><i></i><b>1 800 ₸</b></p>
+            <p class="price-row"><span>Кеспе с курицей</span><i></i><b>1 500 ₸</b></p>
+            <p class="price-row"><span>Солянка</span><i></i><b>1 900 ₸</b></p>
+
+            <h4>Салаты</h4>
+            <p class="price-row"><span>Ачичук</span><i></i><b>900 ₸</b></p>
+            <p class="price-row"><span>Ташкент</span><i></i><b>1 300 ₸</b></p>
+            <p class="price-row"><span>Цезарь с курицей</span><i></i><b>2 100 ₸</b></p>
+          </div>
+
+          <div class="menu-col">
+            <h4>Напитки</h4>
+            <p class="price-row"><span>Чай с молоком</span><i></i><b>800 ₸</b></p>
+            <p class="price-row"><span>Кумыс</span><i></i><b>1 200 ₸</b></p>
+            <p class="price-row"><span>Компот</span><i></i><b>700 ₸</b></p>
+            <p class="price-row"><span>Кофе</span><i></i><b>900 ₸</b></p>
+
+            <h4>Десерты</h4>
+            <p class="price-row"><span>Чак-чак</span><i></i><b>1 100 ₸</b></p>
+            <p class="price-row"><span>Пахлава</span><i></i><b>1 200 ₸</b></p>
+            <p class="price-row"><span>Мороженое</span><i></i><b>800 ₸</b></p>
+          </div>
+        </div>
+        <p class="menu-note">
+          Цены указаны для примера. Актуальное меню и банкетные предложения
+          пришлём в <a href="https://wa.me/77771555288" target="_blank" rel="noopener">WhatsApp</a>.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ОБЕД И БАНКЕТ -->
+  <section class="offer">
+    <div class="wrap offer-in">
+      <div class="rv">
+        <p class="eyebrow">Обед и банкет</p>
+        <h2>Обед по будням за 2 490 ₸</h2>
+        <p class="offer-lead">
+          Суп, горячее и напиток. Подаём за 20 минут, чтобы вы успели вернуться на работу.
+          Для праздника есть зал на 80 гостей и своё меню.
+        </p>
+        <div class="hero-btns">
+          <a class="btn btn-gold" href="https://wa.me/77771555288" target="_blank" rel="noopener">Забронировать зал</a>
+          <a class="btn btn-ghost" href="#branches">Найти филиал</a>
+        </div>
+      </div>
+      <ul class="offer-list rv">
+        <li><span>01</span> С 12:00 до 15:00, кроме выходных</li>
+        <li><span>02</span> Банкеты и торжества — от 6 000 ₸ на гостя</li>
+        <li><span>03</span> Свой торт можно, пробковый сбор — 1 000 ₸</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ОТЗЫВЫ -->
+  <section class="section reviews">
+    <div class="wrap">
+      <p class="eyebrow dark rv">Отзывы</p>
+      <h2 class="rv">Что говорят гости</h2>
+      <div class="review-grid">
+        <figure class="review rv">
+          <blockquote>«Бешбармак как у бабушки. Порции большие, персонал внимательный — теперь ходим по пятницам всей семьёй.»</blockquote>
+          <figcaption><b>Айгуль К.</b><span>гость с Сауран 10В</span></figcaption>
+        </figure>
+        <figure class="review rv">
+          <blockquote>«Быстро подали обед и недорого. Удобно, что можно забронировать стол в WhatsApp за минуту.»</blockquote>
+          <figcaption><b>Данияр М.</b><span>обед по будням</span></figcaption>
+        </figure>
+        <figure class="review rv">
+          <blockquote>«Проводили юбилей в банкетном зале. Помогли с меню и музыкой, гости остались довольны.»</blockquote>
+          <figcaption><b>Сауле Ж.</b><span>банкет на 60 человек</span></figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- ФИЛИАЛЫ -->
+  <section class="branches" id="branches">
+    <div class="wrap">
+      <div class="sec-head rv">
+        <div>
+          <p class="eyebrow">Филиалы</p>
+          <h2>Два адреса в Астане</h2>
+        </div>
+        <p class="sec-lead">Оба зала работают каждый день с 10:00 до 23:00.</p>
+      </div>
+
+      <div class="branch-grid">
+        <article class="branch rv">
+          <p class="branch-tag">Левый берег</p>
+          <h3>Сауран 10В</h3>
+          <p class="branch-text">Тихий зал, большие окна и место для детских праздников.</p>
+          <dl>
+            <div><dt>Телефон</dt><dd><a href="tel:+77771555288">+7 777 155 52 88</a></dd></div>
+            <div><dt>Часы</dt><dd>10:00–23:00</dd></div>
+          </dl>
+          <a class="btn btn-line btn-sm" href="https://www.google.com/maps/search/?api=1&query=Астана+Сауран+10В" target="_blank" rel="noopener">Открыть на карте</a>
+        </article>
+
+        <article class="branch rv">
+          <p class="branch-tag">Правый берег</p>
+          <h3>Култегін 10</h3>
+          <p class="branch-text">Lounge bar, вечерняя музыка и банкетный зал на 80 гостей.</p>
+          <dl>
+            <div><dt>Телефон</dt><dd><a href="tel:+77771555288">+7 777 155 52 88</a></dd></div>
+            <div><dt>Часы</dt><dd>10:00–23:00</dd></div>
+          </dl>
+          <a class="btn btn-line btn-sm" href="https://www.google.com/maps/search/?api=1&query=Астана+Култегін+10" target="_blank" rel="noopener">Открыть на карте</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- КОНТАКТЫ -->
+  <section class="contact" id="contact">
+    <div class="wrap contact-in">
+      <div class="rv">
+        <p class="eyebrow">Контакты</p>
+        <h2>Забронируйте стол</h2>
+        <p class="contact-lead">
+          Напишите нам в WhatsApp — подтвердим бронь и подскажем свободное время.
+          Свежие фото блюд — в Instagram.
+        </p>
+        <div class="hero-btns">
+          <a class="btn btn-gold" href="https://wa.me/77771555288" target="_blank" rel="noopener">WhatsApp</a>
+          <a class="btn btn-ghost" href="https://www.instagram.com/kafe_aldiyar" target="_blank" rel="noopener">@kafe_aldiyar</a>
+        </div>
+      </div>
+
+      <div class="contact-card rv">
+        <a class="contact-phone" href="tel:+77771555288">+7 777 155 52 88</a>
+        <p class="contact-line">Астана, Сауран 10В и Култегін 10</p>
+        <p class="contact-line">Ежедневно с 10:00 до 23:00</p>
+        <p class="contact-line">Кухня: восточная, китайская, европейская</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap foot-in">
+    <div class="foot-brand">
+      <img src="images/logo.webp" alt="" width="36" height="36">
+      <span>Кафе «Алдияр»</span>
+    </div>
+    <nav class="foot-nav" aria-label="Меню в подвале">
+      <a href="#about">О нас</a>
+      <a href="#menu">Меню</a>
+      <a href="#branches">Филиалы</a>
+      <a href="#contact">Контакты</a>
+    </nav>
+    <p class="foot-note">© 2026 Кафе «Алдияр» · Фото блюд: Unsplash</p>
+  </div>
+</footer>
+
+<a class="fab" href="https://wa.me/77771555288" target="_blank" rel="noopener" aria-label="Написать в WhatsApp">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2Zm5.8 14.2c-.2.7-1.4 1.3-2 1.4-.5.1-1.2.1-1.9-.1-1.8-.6-3.5-1.7-5-4.1-.7-1-1-2-1-2.8 0-1 .6-1.5.9-1.8.2-.2.6-.2.8-.2h.5c.2 0 .4.1.6.5l.8 1.9c.1.2 0 .4-.1.6l-.4.5c-.2.2-.3.4-.1.7.6 1 1.4 1.8 2.5 2.3.3.2.5.1.7-.1l.6-.8c.2-.2.4-.2.6-.1l1.8.9c.3.1.4.3.4.5s0 .8-.2 1.5Z"/></svg>
+</a>
+
+<script src="script.js"></script>
+</body>
 </html>
